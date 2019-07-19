@@ -4,7 +4,7 @@ Thermal sap flow sensors were initially proposed in the paper _"Untersuchungen Ã
 
 A good case study for the modern state of commercial thermal sap flow sensors are the [ones produced by Dynamax](http://dynamax.com/products/transpiration-sap-flow/tdp-sap-velocity-thermal-dissipation-probe). Their probe style sap flow sensor costs ~$350 for a single sensor with no data logger or voltage controller. That price can reach near $2000 with those included.
 
-By using a few tricks in the design, we at the OPEnS Lab in collaboration with [Friends of Trees](https://friendsoftrees.org/) hope to design a sap flow sensor that costs less an $50 to produce including labor (priced at $50/hour) that rivals the performance of current designs. I plan to do this by redesigning almost everything to incorporate modern surface mount manufacturing techniques and open sourced communication protocols.
+By using a few tricks in the design, we at the OPEnS Lab in collaboration with [Friends of Trees] and the [Washington Fruit Tree Research Commission] (https://friendsoftrees.org/) hope to design a sap flow sensor that costs less an $50 to produce including labor (priced at $50/hour) that rivals the performance of current designs. I plan to do this by redesigning almost everything to incorporate modern surface mount manufacturing techniques and open sourced communication protocols.
 
 # OBJECTIVES
 * Create SMD based Sap Flow design
