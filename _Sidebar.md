@@ -8,7 +8,7 @@ _How a thermal sap flow sensor works in theory._
 * Code
 * Initial Design
 * Heat Pulse Math
-* Build Tutorial
+* [Build Guide](https://github.com/OPEnSLab-OSU/SapFlowMeter/wiki/Build-Guide)
 * TDM vs. HRM
 * Orchid Test
 * Tree Test 1 (TDM)
